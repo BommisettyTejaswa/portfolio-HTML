@@ -1,0 +1,157 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f1f1f1;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header and Navigation Styles */
+        header {
+            background-color: #333;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            background-color: #ff6347;
+        }
+.portfolio1 {
+            display: flex;
+            
+            width:100%;
+            padding: 5px;
+        }
+.portfolio-item1 {
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+
+width:100%;
+        }
+
+        /* Portfolio Section */
+
+        .portfolio {
+            display: flex;
+            
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .portfolio-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        /* Portfolio Item Hover Effect */
+        .portfolio-item:hover {
+            transform: scale(1.05);
+        }
+
+        .portfolio-item h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-item p {
+            color: #777;
+        }
+
+        /* Form Section */
+        form {
+            padding: 30px;
+            background-color: #333;
+            color: white;
+        }
+
+        form input[type="text"], form input[type="email"], form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        form input[type="submit"] {
+            background-color: #ff6347;
+            border: none;
+            padding: 12px 20px;
+            color: white;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+        }
+
+        form input[type="submit"]:hover {
+            background-color:blue;
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            font-size: 1.1em;
+        }
+
+        /* Pseudo-elements and pseudo-classes */
+        h2::before {
+            content: "→ ";
+            color: #ff6347;
+            font-size: 24px;
+        }
+
+        /* Pseudo-class for first letter */
+        p::first-letter {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ff6347;
+        }
+
+        /* Combinator Selectors */
+        .content p + p {
+            margin-top: 20px;
+        }
+
+        .content h2{
+            color: yellow;
+        }
+
+        /* Attribute Selectors */
+        form input[type="text"]:focus, form input[type="email"]:focus, form textarea:focus {
+            border-color: #ff6347;
+            outline: none;
+        }
